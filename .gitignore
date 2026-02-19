@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
+logs/
+*.log
+.aoi/
+coverage/
+.nyc_output/
+*.tsbuildinfo
